@@ -1,0 +1,23 @@
+<h1>Contact</h1>
+<p class="muted">편하게 메시지 남겨주세요. (전송 기능은 나중에 붙일 예정)</p>
+
+<%= form_with url: contact_path, method: :post, class: "form" do %>
+<div class="field">
+    <label class="label" for="name">Name</label>
+    <%= text_field_tag :name, nil, id: "name", class: "input", placeholder: "Your name" %>
+</div>
+
+<div class="field">
+    <label class="label" for="email">Email</label>
+    <%= email_field_tag :email, nil, id: "email", class: "input", placeholder: "you@example.com" %>
+</div>
+
+<div class="field">
+    <label class="label" for="message">Message</label>
+    <%= text_area_tag :message, nil, id: "message", class: "textarea", rows: 6, placeholder: "Write your message..." %>
+</div>
+
+<div class="actions">
+    <%= submit_tag "Send", class: "btn btn--primary" %>
+</div>
+<% end %>

@@ -1,0 +1,287 @@
+/* Layout */
+.container {
+    max-width: 720px;
+    margin: 60px auto;
+    padding: 0 16px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.site-header {
+    border-bottom: 1px solid #eee;
+    padding: 16px;
+}
+
+.nav {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* Links */
+.nav__link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav__link:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn--primary {
+    background: #111;
+    color: #fff;
+}
+
+/* Header */
+.site-header {
+    border-bottom: 1px solid #eee;
+    background: #fff;
+}
+
+.header-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo__link {
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration: none;
+    color: #111;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    gap: 16px;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+}
+
+.nav__link:hover {
+    color: #000;
+}
+
+/* 🔥 현재 페이지 */
+.nav__link--active {
+    color: #000;
+    font-weight: 700;
+    border-bottom: 2px solid #000;
+    padding-bottom: 2px;
+}
+
+/* Small helpers */
+.muted {
+    color: #666;
+}
+
+/* Cards grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+/* Card */
+.card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 16px;
+    background: #fff;
+}
+
+.card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card__title {
+    margin: 0;
+    font-size: 18px;
+}
+
+.card__desc {
+    margin: 10px 0 12px;
+    color: #444;
+}
+
+/* Badge / Pills */
+.badge {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.pill {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #f6f6f6;
+    color: #333;
+}
+
+/* Actions */
+.card__actions {
+    display: flex;
+    gap: 12px;
+}
+
+.card__link {
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.card__link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Subtle interaction */
+.card {
+    transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    border-color: #e5e5e5;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.card__title {
+    letter-spacing: -0.01em;
+}
+
+.card__desc {
+    line-height: 1.55;
+}
+
+.card__link {
+    color: #555;
+    font-weight: 500;
+}
+
+.card__link:hover {
+    color: #000;
+}
+
+.is-disabled {
+    color: #aaa;
+    pointer-events: none;
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid #eee;
+    margin-top: 64px;
+    padding: 24px 16px;
+    color: #666;
+    font-size: 13px;
+}
+
+.footer-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-link {
+    color: #666;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #000;
+}
+
+.footer-sep {
+    opacity: 0.6;
+}
+
+/* Flash */
+.flash {
+    border: 1px solid #eee;
+    background: #fafafa;
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+/* Form */
+.form {
+    margin-top: 16px;
+    display: grid;
+    gap: 14px;
+}
+
+.field {
+    display: grid;
+    gap: 6px;
+}
+
+.label {
+    font-size: 13px;
+    color: #555;
+}
+
+.input,
+.textarea {
+    width: 100%;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+}
+
+.input:focus,
+.textarea:focus {
+    border-color: #cfcfcf;
+}
+
+/* Actions */
+.actions {
+    margin-top: 6px;
+}
